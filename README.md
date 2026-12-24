@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm FrozenWave18 🌱
 
-<!--
-**FrozenWave18/FrozenWave18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · Thai & Hindi speaker
 
-Here are some ideas to get you started:
+**Tech I use:** `Python & PyTorch` · `Python & pandas` · `Elixir` · `TypeScript, React & Node.js` · `Java` · `Rust & WebAssembly`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### On my radar
+
+- distributed systems
+- Python
+- testing
+
+### A few things about me
+
+- 🌱 Learning Croatian and Malay
+- 🔭 Currently building a tool that scratches my own itch
+
+### What I'm up to
+
+- 📍 Around Debrecen
+- 📚 Learning Perl and TypeScript
+
+_Thanks for reading — feel free to look around._
